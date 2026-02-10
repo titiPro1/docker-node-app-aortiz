@@ -1,0 +1,12 @@
+{
+  "name": "docker-node-app-aortiz",
+  "version": "1.0.0",
+  "description": "App de prueba para Docker",
+  "main": "app.js",
+  "dependencies": {
+    "express": "^4.17.1"
+  },
+  "scripts": {
+    "start": "node app.js"
+  }
+}
